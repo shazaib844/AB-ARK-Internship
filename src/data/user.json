@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Khan",
+    "email": "ahmed.khan@gmail.com",
+    "phone": "0301-4567890"
+  },
+  {
+    "id": 2,
+    "name": "Ayesha Malik",
+    "email": "ayesha.malik@gmail.com",
+    "phone": "0312-9876543"
+  },
+  {
+    "id": 3,
+    "name": "Usman Ali",
+    "email": "usman.ali@gmail.com",
+    "phone": "0333-1122334"
+  },
+  {
+    "id": 4,
+    "name": "Fatima Noor",
+    "email": "fatima.noor@gmail.com",
+    "phone": "0345-5566778"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Ahmed",
+    "email": "bilal.ahmed@gmail.com",
+    "phone": "0321-9988776"
+  },
+  {
+    "id": 6,
+    "name": "Hassan Raza",
+    "email": "hassan.raza@gmail.com",
+    "phone": "0307-3344556"
+  }
+]
