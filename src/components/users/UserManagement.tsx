@@ -4,7 +4,7 @@ import AddUserModal from "./AddUserModal";
 import type { JsonUser } from "../../types/jsonUser";
 import userData from "../../data/user.json";
 
-// Assert type for TypeScript
+
 const initialUsers: JsonUser[] = userData as JsonUser[];
 
 const UserManagement = () => {
@@ -12,7 +12,7 @@ const UserManagement = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [search, setSearch] = useState("");
 
-  // Filter users dynamically
+
   const filteredUsers = users.filter(
     (user) =>
       user.name.toLowerCase().includes(search.toLowerCase()) ||
@@ -20,7 +20,6 @@ const UserManagement = () => {
       user.phone.includes(search)
   );
 
-  // Function to add new user
   const addUser = (newUser: JsonUser) => {
     setUsers((prev) => [...prev, newUser]);
   };
