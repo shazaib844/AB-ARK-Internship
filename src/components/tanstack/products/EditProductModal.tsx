@@ -13,7 +13,7 @@ const EditProductModal: React.FC<EditProductModalProps> = ({ product, onClose })
   // Initialize formData directly from product, fallback to empty fields
   const [formData, setFormData] = useState<Omit<Product, "id">>(
     product
-      ? (({ id, ...rest }) => rest)(product)
+      ? (({ ...rest }) => rest)(product)
       : {
           title: "",
           description: "",
